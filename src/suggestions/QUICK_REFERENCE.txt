@@ -1,0 +1,277 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║              NEUROYOGA SCROLL TRANSFORMATION - QUICK REFERENCE             ║
+║                    Complete Prompt Package for Gemini CLI                  ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 📋 WHAT'S IN YOUR PACKAGE                                                 ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+✅ README.md
+   └─ START HERE: Overview of all files and how to use them
+
+✅ GEMINI_CLI_COMMAND.txt ⭐ (RECOMMENDED)
+   └─ Direct copy-paste prompt ready for Gemini
+   └─ Fastest way to get results
+
+✅ IMPLEMENTATION_SPEC.md
+   └─ Deep technical reference (for developers who want details)
+   └─ Line-by-line breakdown of changes
+
+✅ GEMINI_PROMPT.md
+   └─ Comprehensive specification with structure
+   └─ Best for understanding full requirements
+
+✅ GEMINI_CLI_USAGE_GUIDE.md
+   └─ 5 different ways to execute the prompt
+   └─ Troubleshooting and tips
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 🚀 QUICK START (3 STEPS)                                                  ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Step 1: COPY
+┌──────────────────────────────────────────────────────────────┐
+│ Open: GEMINI_CLI_COMMAND.txt                                 │
+│ Select all text (Ctrl+A or Cmd+A)                            │
+│ Copy it (Ctrl+C or Cmd+C)                                    │
+└──────────────────────────────────────────────────────────────┘
+
+Step 2: PASTE
+┌──────────────────────────────────────────────────────────────┐
+│ Go to: https://aistudio.google.com                           │
+│   OR: Your Gemini CLI terminal                               │
+│ Paste the text (Ctrl+V or Cmd+V)                             │
+│ Hit Enter/Send                                               │
+└──────────────────────────────────────────────────────────────┘
+
+Step 3: INTEGRATE
+┌──────────────────────────────────────────────────────────────┐
+│ 1. Copy the App.tsx code from Gemini's response              │
+│ 2. Replace your current App.tsx file                         │
+│ 3. Run: npm run dev (or yarn dev)                            │
+│ 4. Test the scroll! ✨                                        │
+└──────────────────────────────────────────────────────────────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 📱 WHAT WILL BE TRANSFORMED                                              ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+BEFORE:                          AFTER:
+┌─────────────────────┐         ┌──────────────────────┐
+│ Section 1: Hero     │         │ Page 1: Hero (scroll)│
+│ Section 2: Philos.  │  ──→    │ Page 2: Philos.      │
+│ Section 3: Pipeline │         │ Pipeline (appears    │
+│ Section 4: Arch     │         │ Arch (when scrolled) │
+│ Section 5: Footer   │         │ Footer (at bottom)   │
+└─────────────────────┘         └──────────────────────┘
+
+SCROLL BEHAVIOR:
+┌─────────────────────────────────────────┐
+│ Initial: Page 1 visible                 │
+│ Scroll down → Page 1 fades out ✨        │
+│ Scroll down → Page 2 fades in  ✨        │
+│ Scroll more → Pipeline appears          │
+│ Continue → Normal page scroll            │
+└─────────────────────────────────────────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 💡 CHOOSE YOUR STYLE                                                     ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+IF YOU WANT...                          USE THIS...
+
+Fast and simple                    ─→  GEMINI_CLI_COMMAND.txt
+(just paste and go)                   (copy-paste ready)
+
+To understand changes              ─→  IMPLEMENTATION_SPEC.md
+(technical details)                   (line-by-line breakdown)
+
+Comprehensive overview             ─→  GEMINI_PROMPT.md
+(structured requirements)             (with sections)
+
+Help executing the prompt           ─→  GEMINI_CLI_USAGE_GUIDE.md
+(methods & troubleshooting)           (step-by-step guide)
+
+Introduction to everything         ─→  README.md
+(start here)                          (overview of all files)
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 📄 PAGE SPECIFICATIONS                                                   ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+PAGE 1 (Hero - Scroll Screen 1)
+├─ Heading: "NeuroYoga. An on-device AI pipeline..."
+├─ Background: Orange warm gradient
+├─ Styling: Large serif italic text
+├─ Clip-path: Diagonal bottom (polygon(0 0, 100% 0, 100% 85%, 0 100%))
+├─ Animation: Fades out & moves up as you scroll
+├─ Special: Animated scroll indicator at bottom
+└─ Z-index: 2
+
+PAGE 2 (Philosophy - Scroll Screen 2)
+├─ Heading: "100% on-device AI. Under 10ms latency..."
+├─ Background: Brown warm gradient
+├─ Styling: Same as Page 1
+├─ Clip-path: Diagonal top (polygon(0 15%, 100% 0, 100% 100%, 0 100%))
+├─ Animation: Fades in & moves up as you scroll
+├─ Special: None (clean entry)
+└─ Z-index: 1
+
+AFTER (Normal Sections)
+├─ Pipeline: Interactive visualization (all features work)
+├─ Architecture: Grid unchanged
+└─ Footer: Preserved as-is
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ ✨ FEATURES INCLUDED                                                     ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+✅ Smooth scroll detection (wheel + touch)
+✅ Proportional animations (not snap-based)
+✅ Beautiful fade/translate transitions
+✅ Animated scroll indicator
+✅ Responsive design (mobile, tablet, desktop)
+✅ 60fps smooth performance
+✅ All existing functionality preserved
+✅ TypeScript types maintained
+✅ Framer Motion for animations
+✅ Tailwind CSS styling
+✅ Accessibility considerations
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 🛠️ BEFORE YOU START                                                     ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+☑️ Do you have Gemini access?
+   ├─ Web UI: https://aistudio.google.com (free, no API key needed)
+   ├─ CLI: Install with: npm install -g @google-ai/cli
+   └─ API: Have your GEMINI_API_KEY ready
+
+☑️ Do you have your files backed up?
+   └─ Save current App.tsx to App.tsx.backup
+
+☑️ Have you read README.md?
+   └─ Understand what these prompts do
+
+☑️ Are you ready to paste into Gemini?
+   └─ Copy GEMINI_CLI_COMMAND.txt and go!
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 🎯 EXECUTION METHODS                                                     ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+METHOD 1: Web UI (Easiest)
+├─ Go to: https://aistudio.google.com
+├─ Create new chat
+├─ Paste GEMINI_CLI_COMMAND.txt
+├─ Click Send
+└─ Get response!
+
+METHOD 2: CLI (For developers)
+├─ Set API key: export GEMINI_API_KEY="your-key"
+├─ Pipe prompt: cat GEMINI_CLI_COMMAND.txt | gemini
+├─ Or: gemini < GEMINI_CLI_COMMAND.txt
+└─ Get response!
+
+METHOD 3: With Files
+├─ Create combined input file
+├─ Include App.tsx content
+├─ Include prompts
+├─ Send to Gemini
+└─ Get response!
+
+(See GEMINI_CLI_USAGE_GUIDE.md for detailed methods)
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ ✅ AFTER YOU GET THE RESPONSE                                            ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+1. Read Gemini's response
+   └─ It will explain the changes it made
+
+2. Find the App.tsx code section
+   └─ Usually marked with ```tsx ... ```
+
+3. Copy that code
+   └─ Ctrl+C or Cmd+C
+
+4. Replace your file
+   └─ Paste into your src/App.tsx
+
+5. Test it
+   └─ npm run dev or yarn dev
+
+6. Verify it works
+   ☑️ Scroll down on Page 1
+   ☑️ See Page 2 fade in smoothly
+   ☑️ Continue scrolling to see Pipeline
+   ☑️ All animations smooth?
+   ☑️ Mobile scroll works?
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 🆘 TROUBLESHOOTING                                                       ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+PROBLEM: "Can't find Gemini CLI"
+SOLUTION: Use web UI at https://aistudio.google.com instead
+          OR: npm install -g @google-ai/cli
+
+PROBLEM: "API key not found"
+SOLUTION: export GEMINI_API_KEY="your-actual-key"
+          OR: Use web UI (doesn't need key)
+
+PROBLEM: "Response is incomplete"
+SOLUTION: Ask Gemini in follow-up: "Continue with the rest"
+          OR: Send prompt in smaller chunks
+
+PROBLEM: "Code has syntax errors"
+SOLUTION: Check you copied the entire ```tsx ... ``` block
+          OR: Ask Gemini to fix: "Fix syntax errors in this code"
+
+PROBLEM: "Scroll animation is slow/janky"
+SOLUTION: Tell Gemini: "Make scroll animation faster and smoother"
+          OR: Check browser DevTools performance
+
+For more troubleshooting → GEMINI_CLI_USAGE_GUIDE.md
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 📞 NEED MORE HELP?                                                       ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Want to understand the technical details?
+  └─ Read: IMPLEMENTATION_SPEC.md
+
+Don't know how to execute the prompt?
+  └─ Read: GEMINI_CLI_USAGE_GUIDE.md
+
+Want a quick overview?
+  └─ Read: README.md
+
+Just want to get it done?
+  └─ Copy GEMINI_CLI_COMMAND.txt and send!
+
+Need detailed requirements?
+  └─ Read: GEMINI_PROMPT.md
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 🎉 YOU'RE READY!                                                         ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Next step:
+1. Open GEMINI_CLI_COMMAND.txt
+2. Copy all text
+3. Go to https://aistudio.google.com
+4. Paste it
+5. Hit Send
+6. Wait for response
+7. Extract App.tsx code
+8. Replace your file
+9. Test it
+10. Enjoy your beautiful scroll experience! 🚀
+
+═════════════════════════════════════════════════════════════════════════════
+
+Questions? See README.md for detailed explanations of each file.
+
+Version: 1.0 | Ready to use ✅ | Good luck! 🎨

@@ -1,0 +1,33 @@
+{
+  "criteria": {
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 0.8,
+      "judgeModelOptions": {
+        "judgeModel": "gemini-flash-latest",
+        "numSamples": 1
+      },
+      "rubrics": [
+        {
+          "rubricId": "three_brain_architecture",
+          "rubricContent": { "textProperty": "The response must explicitly propose an architecture using a 'Three Brain' model structure." }
+        },
+        {
+          "rubricId": "on_device_efficiency",
+          "rubricContent": { "textProperty": "The response must heavily prioritize and explain on-device AI efficiency, privacy-preserving systems, and low-latency inference." }
+        },
+        {
+          "rubricId": "technical_stack",
+          "rubricContent": { "textProperty": "The response must mention and correctly position tools like PyTorch, ONNX Runtime, Graph Neural Networks (GNNs), and Vision-Language Models (VLMs)." }
+        },
+        {
+          "rubricId": "senior_persona",
+          "rubricContent": { "textProperty": "The response must be written in the authoritative, expert tone of a Senior Google Software Engineer serving as a Tech Lead." }
+        },
+        {
+          "rubricId": "no_hallucinations",
+          "rubricContent": { "textProperty": "The response must be factually accurate, grounded in real-world ML engineering practices, and must not hallucinate fake technologies or impossible performance metrics." }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "criteria": {
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 0.8,
+      "judgeModelOptions": {
+        "judgeModel": "gemini-flash-latest",
+        "numSamples": 1
+      },
+      "rubrics": [
+        {
+          "rubricId": "fastapi_websocket_implementation",
+          "rubricContent": { "textProperty": "The response must contain a Python FastAPI implementation of a WebSocket streaming endpoint." }
+        },
+        {
+          "rubricId": "defensive_programming_validation",
+          "rubricContent": { "textProperty": "The implementation must use defensive programming, incorporating exhaustive data validation (e.g., using Pydantic or manual checks) to handle malformed ML tensor outputs." }
+        },
+        {
+          "rubricId": "disconnection_handling",
+          "rubricContent": { "textProperty": "The implementation must correctly catch and handle mid-stream client disconnections (e.g., catching WebSocketDisconnect) without crashing." }
+        },
+        {
+          "rubricId": "error_handling",
+          "rubricContent": { "textProperty": "The implementation must demonstrate zero-tolerance for unhandled exceptions by wrapping the stream in a try-except block and returning standardized error codes if a failure occurs." }
+        },
+        {
+          "rubricId": "test_driven",
+          "rubricContent": { "textProperty": "The response must include an example of a unit or integration test (e.g., using pytest and TestClient) to verify the behavior under failure states." }
+        }
+      ]
+    }
+  }
+}

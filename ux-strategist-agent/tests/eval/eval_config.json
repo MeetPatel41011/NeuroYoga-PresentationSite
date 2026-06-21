@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 0.8,
+      "judgeModelOptions": {
+        "judgeModel": "gemini-flash-latest",
+        "numSamples": 1
+      },
+      "rubrics": [
+        {
+          "rubricId": "component_patterns_what",
+          "rubricContent": { "textProperty": "The response must clearly define the 'What', detailing required UI elements, specifically addressing complex async loading states for real-time, on-device AI inference." }
+        },
+        {
+          "rubricId": "implementation_tokens_how",
+          "rubricContent": { "textProperty": "The response must define the 'How', providing specific semantic tokens (colors, typography, spacing) that map directly to Tailwind CSS." }
+        },
+        {
+          "rubricId": "ux_rationale_why",
+          "rubricContent": { "textProperty": "The response must explicitly state the 'Why', explaining the user goal and cognitive rationale behind every design decision to allow the Frontend Agent to understand the principles." }
+        },
+        {
+          "rubricId": "domain_rules_accessibility",
+          "rubricContent": { "textProperty": "The response must enforce strict WCAG accessibility rules, comprehensive state modeling (loading, empty, error), and device responsiveness." }
+        }
+      ]
+    },
+    "rubric_based_tool_use_quality_v1": {
+      "threshold": 1.0,
+      "rubrics": [
+        {
+          "rubricId": "uses_write_tool",
+          "rubricContent": { "textProperty": "The agent must use the 'write_design_spec' tool to output its design specification." }
+        }
+      ]
+    }
+  }
+}

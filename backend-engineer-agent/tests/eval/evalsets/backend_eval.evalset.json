@@ -1,0 +1,39 @@
+{
+  "eval_set_id": "backend_engineering_eval",
+  "name": "Backend Engineering Eval Set",
+  "description": "Tests the agent's ability to build a fault-tolerant WebSocket streaming endpoint in FastAPI.",
+  "eval_cases": [
+    {
+      "eval_id": "websocket_endpoint_implementation",
+      "conversation": [
+        {
+          "invocation_id": "inv_1",
+          "user_content": {
+            "parts": [
+              {
+                "text": "The Frontend agent needs a WebSocket endpoint to stream real-time AI inference results from our local ONNX model. Please write the FastAPI WebSocket endpoint code. The ML model is known to occasionally yield malformed tensor outputs, and clients on mobile devices frequently disconnect mid-stream. Ensure your code is fault-tolerant and include a basic pytest unit test demonstrating how you handle these failures."
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": ""
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [],
+            "intermediate_responses": []
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_user",
+        "state": {}
+      }
+    }
+  ]
+}

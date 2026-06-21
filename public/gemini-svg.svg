@@ -1,0 +1,41 @@
+<svg viewBox="0 0 300 600" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="phone-edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d1d1d6" />
+      <stop offset="5%" stop-color="#3a3a3c" />
+      <stop offset="50%" stop-color="#1c1c1e" />
+      <stop offset="95%" stop-color="#2c2c2e" />
+      <stop offset="100%" stop-color="#8e8e93" />
+    </linearGradient>
+  </defs>
+
+  <g id="iphone-premium" transform="translate(10, 10)">
+    
+    <rect x="0" y="0" width="280" height="580" rx="52" fill="url(#phone-edge)" />
+    
+    <rect x="-1" y="80" width="3" height="4" fill="#111" />
+    <rect x="278" y="80" width="3" height="4" fill="#111" />
+    <rect x="-1" y="480" width="3" height="4" fill="#111" />
+    <rect x="278" y="480" width="3" height="4" fill="#111" />
+
+    <rect x="-3" y="140" width="3" height="30" rx="1" fill="#2c2c2e" />
+    <rect x="-3" y="190" width="3" height="55" rx="1" fill="#2c2c2e" />
+    <rect x="-3" y="260" width="3" height="55" rx="1" fill="#2c2c2e" />
+    
+    <rect x="280" y="190" width="3" height="80" rx="1" fill="#2c2c2e" />
+
+    <rect x="4" y="4" width="272" height="572" rx="48" fill="#000000" />
+
+    <rect x="12" y="12" width="256" height="556" rx="40" fill="#ffffff" />
+    
+    <g id="dynamic-island" transform="translate(90, 22)">
+      <rect x="0" y="0" width="100" height="30" rx="15" fill="#000000" />
+      <circle cx="82" cy="15" r="5" fill="#1c1c1e" />
+      <circle cx="83" cy="14" r="1.5" fill="#3a3a3c" />
+    </g>
+
+    <g id="phone-screen-dynamic-area" transform="translate(12, 60)">
+      </g>
+
+  </g>
+</svg>

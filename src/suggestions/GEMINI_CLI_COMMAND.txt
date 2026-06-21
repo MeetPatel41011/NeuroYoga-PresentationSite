@@ -1,0 +1,161 @@
+================================================================================
+COPY THIS ENTIRE TEXT AND PASTE INTO GEMINI CLI
+================================================================================
+
+You are an expert React developer. I have a React application (NeuroYoga) that displays multiple sections sequentially. I need to transform the first two sections into a full-page scroll experience with smooth transitions between pages, while keeping all remaining sections and functionality intact.
+
+## CURRENT STRUCTURE
+
+The app currently has these sections:
+1. Hero Section (Section 1): Displays title "NeuroYoga." and description
+2. Philosophy Section (Section 2): Displays quote about on-device AI
+3. Pipeline Section (Section 3): Interactive visualization
+4. Architecture Grid Section (Section 4): OfflineArchitectureGrid component
+5. Footer Section (Section 5): Footer with branding
+
+## DESIRED TRANSFORMATION
+
+Convert Sections 1-2 into a full-page scroll experience where:
+
+**Page 1 (Hero - First Scroll Screen):**
+- Heading: "NeuroYoga. An on-device AI pipeline that predicts the perfect yoga schedule based exactly on what your body needs—powered by smartwatch biometrics."
+- Background: `linear-gradient(135deg, rgba(245, 167, 107, 0.95) 0%, rgba(220, 113, 76, 0.95) 100%)`
+- Styling: Large serif italic text (keep existing `text-[10rem]` style)
+- Subtext styling: Clean sans-serif, light weight
+- Diagonal clip-path bottom: `polygon(0 0, 100% 0, 100% 85%, 0 100%)`
+- Scroll indicator: Animated scroll wheel at bottom showing "Scroll"
+- Full viewport height (100vh)
+- Z-index: 2
+
+**Page 2 (Philosophy - Second Scroll Screen):**
+- Heading: "100% on-device AI. Under 10ms latency with minimal computation. Good for your watch, perfect for your body. It's not magic, it's structured architecture."
+- Background: `linear-gradient(135deg, rgba(210, 140, 90, 0.95) 0%, rgba(180, 100, 60, 0.95) 100%)`
+- Styling: Same text styling as Page 1
+- Diagonal clip-path top: `polygon(0 15%, 100% 0, 100% 100%, 0 100%)`
+- Full viewport height (100vh)
+- Z-index: 1
+- Initially positioned below viewport
+
+**Scroll Mechanics:**
+- Detect wheel and touch scroll events
+- Calculate scroll progress (0 to 1 as user scrolls from Page 1 to Page 2)
+- Animate Page 1: opacity 1→0, translateY 0→-30px
+- Animate Page 2: opacity 0→1, translateY 30px→0
+- Smooth easing throughout (not snap-based)
+- After Page 2 is fully visible, normal scrolling resumes to show Pipeline, Architecture, and Footer sections
+
+**Optional Enhancements:**
+- Add subtle floating background elements (animated circles) to both pages
+- Hide scroll indicator after user begins scrolling
+- Support keyboard navigation (arrow keys)
+- Add `prefers-reduced-motion` support
+
+## EXISTING DEPENDENCIES
+
+Your project uses:
+- React 18+
+- Framer Motion (v10+)
+- Tailwind CSS
+- TypeScript
+- Lucide React icons
+- Existing custom components (InputHubNode, StateDetectionNode, etc.)
+
+## REQUIREMENTS FOR THE CODE
+
+1. **Create a scroll detection hook or use useState**
+   - Track scroll distance between 0 and window.innerHeight
+   - Support both wheel and touch events
+   - Use passive event listeners where possible
+
+2. **Use Framer Motion for smooth animations**
+   - No snap scrolling - proportional to scroll distance
+   - Smooth easing curves (cubic-bezier or Framer's easing presets)
+   - Translate and opacity changes
+
+3. **Maintain all existing functionality**
+   - Keep all component logic (InputHub, StateDetection, etc.)
+   - Keep Pipeline, Architecture Grid, Footer sections untouched
+   - Preserve all Framer Motion animations in other components
+   - Keep color scheme and dark theme
+
+4. **Responsive design**
+   - Mobile: Touch scrolling works smoothly
+   - Tablet: Proper spacing and text sizing
+   - Desktop: Optimized for larger screens
+   - No horizontal scroll overflow
+
+5. **Performance**
+   - Smooth 60fps animations
+   - Avoid forced layout thrashing
+   - Use will-change CSS hints if needed
+   - Debounce or throttle scroll listeners if necessary
+
+6. **Code style**
+   - Use TypeScript types
+   - Add helpful comments explaining scroll logic
+   - Keep component structure clean
+   - Use Tailwind classes where possible
+
+## DELIVERABLES
+
+Please provide:
+
+1. **Updated App.tsx**
+   - Scroll container logic at top level
+   - Modified hero section with Page 1 styling and scroll indicator
+   - Modified philosophy section with Page 2 styling
+   - Preserved pipeline, architecture, and footer sections
+   - All animations and interactions working
+
+2. **CSS/Tailwind notes**
+   - List any custom CSS needed (if Tailwind alone isn't sufficient)
+   - Explain clip-path implementation
+   - Document the scroll animation approach
+
+3. **Brief explanation**
+   - How scroll detection works
+   - How animation values are calculated
+   - Any breaking changes (if any)
+
+## EXAMPLE SCROLL BEHAVIOR
+
+User action → Expected result:
+
+1. Page loads → Page 1 visible, Page 2 below viewport, scroll indicator visible
+2. User scrolls down 50% → Page 1 opacity 0.5, Page 2 opacity 0.5, both translate halfway
+3. User scrolls down 100% → Page 1 invisible, Page 2 fully visible
+4. User scrolls down more → Pipeline section appears, normal page scrolling
+5. User scrolls back up → Animation reverses smoothly
+
+## TESTING REQUIREMENTS
+
+Confirm these work after implementation:
+- ✓ Smooth scroll from Page 1 to Page 2
+- ✓ Smooth scroll back up from Page 2 to Page 1
+- ✓ Text remains readable during transition
+- ✓ Mobile/touch scrolling works
+- ✓ Desktop/wheel scrolling works
+- ✓ Pipeline section visible after scroll past Page 2
+- ✓ All existing animations still work
+- ✓ No layout shift or jank
+- ✓ Responsive on all screen sizes
+
+---
+
+## CONTEXT: CURRENT App.tsx STRUCTURE
+
+The App.tsx file contains:
+- Default export function App()
+- Multiple component definitions (InputHubNode, StateDetectionNode, etc.)
+- 5 sections in render: Hero, Philosophy, Pipeline, Architecture, Footer
+- Uses dark theme: bg-[#09090b], text-white
+- Uses accent color: #FF2D55
+- Imports from lucide-react and framer-motion
+
+---
+
+GO AHEAD AND PROVIDE THE UPDATED App.tsx CODE NOW.
+Keep the existing App.css file as-is (no major changes needed there).
+Add any new styles inline with Tailwind or as comments if custom CSS required.
+
+================================================================================

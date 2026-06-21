@@ -1,0 +1,46 @@
+{
+  "eval_set_id": "ux_design_eval",
+  "name": "UX Design Eval Set",
+  "description": "Tests the agent's ability to output comprehensive design specs.",
+  "eval_cases": [
+    {
+      "eval_id": "on_device_inference_ui",
+      "conversation": [
+        {
+          "invocation_id": "inv_1",
+          "user_content": {
+            "parts": [
+              {
+                "text": "The Tech Lead has requested a UI design spec for a real-time, on-device AI inference feature in a health application. It takes 2-3 seconds to process the biometric data on-device. Please provide the comprehensive design spec as a Markdown document. Remember to use calm, low-visual-stress palettes as per our domain rules."
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": ""
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "write_design_spec",
+                "args": {
+                  "filename": "on_device_ai_inference.md"
+                }
+              }
+            ],
+            "intermediate_responses": []
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_user",
+        "state": {}
+      }
+    }
+  ]
+}

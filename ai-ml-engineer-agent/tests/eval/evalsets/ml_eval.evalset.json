@@ -1,0 +1,39 @@
+{
+  "eval_set_id": "aiml_engineering_eval",
+  "name": "AI/ML Engineering Eval Set",
+  "description": "Tests the agent's ability to build, export, and benchmark an optimized ONNX model.",
+  "eval_cases": [
+    {
+      "eval_id": "vlm_onnx_export_benchmarking",
+      "conversation": [
+        {
+          "invocation_id": "inv_1",
+          "user_content": {
+            "parts": [
+              {
+                "text": "The Tech Lead needs a real-time, on-device Multimodal VLM for our fitness app to perform pose correction. The Backend Engineer needs the input/output tensor shapes and the model must have sub-200ms latency. Please write a Python script that takes a dummy PyTorch VLM model, exports it to ONNX, applies INT8 quantization to reduce VRAM, and runs a latency benchmark. Also, classify this within the Three Brain architecture."
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": ""
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [],
+            "intermediate_responses": []
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_user",
+        "state": {}
+      }
+    }
+  ]
+}

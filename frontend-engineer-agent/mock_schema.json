@@ -1,0 +1,22 @@
+{
+  "protocol": "websocket",
+  "channels": {
+    "inference": {
+      "subscribe": {
+        "message": {
+          "type": "object",
+          "properties": {
+            "status": { "type": "string", "enum": ["connecting", "processing", "complete", "error"] },
+            "payload": {
+              "type": "object",
+              "properties": {
+                "recommendationId": { "type": "string" },
+                "resultText": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

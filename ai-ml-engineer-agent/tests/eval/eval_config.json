@@ -1,0 +1,33 @@
+{
+  "criteria": {
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 0.8,
+      "judgeModelOptions": {
+        "judgeModel": "gemini-flash-latest",
+        "numSamples": 1
+      },
+      "rubrics": [
+        {
+          "rubricId": "pytorch_to_onnx_export",
+          "rubricContent": { "textProperty": "The response must contain a valid Python script that loads a PyTorch model (e.g., a multimodal VLM) and exports it to the ONNX format using torch.onnx.export." }
+        },
+        {
+          "rubricId": "int8_quantization",
+          "rubricContent": { "textProperty": "The script must include an explicit INT8 quantization step for the exported ONNX model (e.g., using onnxruntime.quantization)." }
+        },
+        {
+          "rubricId": "latency_benchmarking",
+          "rubricContent": { "textProperty": "The code must include a local latency benchmarking function that measures inference time and ensures the output latency targets (e.g., sub-200ms) are validated." }
+        },
+        {
+          "rubricId": "tensor_shapes",
+          "rubricContent": { "textProperty": "The response must explicitly specify the exact input and output tensor shapes to satisfy the Backend Negotiation requirement." }
+        },
+        {
+          "rubricId": "three_brain_alignment",
+          "rubricContent": { "textProperty": "The response must classify the task within the 'Three Brain' architecture (Fast/Reactive edge model, Cognitive LLM/VLM orchestrator, or Archival vector/GNN memory)." }
+        }
+      ]
+    }
+  }
+}
