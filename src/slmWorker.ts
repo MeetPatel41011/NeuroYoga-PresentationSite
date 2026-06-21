@@ -4,7 +4,7 @@ import { pipeline, env } from '@xenova/transformers';
 env.allowLocalModels = false;
 
 class PipelineSingleton {
-    static task = 'text2text-generation';
+    static task: any = 'text2text-generation';
     static model = 'Xenova/LaMini-Flan-T5-77M';
     static instance: any = null;
 
