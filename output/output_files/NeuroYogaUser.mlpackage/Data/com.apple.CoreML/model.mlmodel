@@ -1,284 +1,0 @@
-õ
-
-user_features
-*
- €R
-user_embedding
-*
-  €¢¶
-1NeuroYoga User Embedding Tower (17-dim to 32-dim)1.0
-Meet Patel"Proprietary¢:
-#com.github.apple.coremltools.sourcetorch==2.10.0+cu128¢+
-$com.github.apple.coremltools.version9.0¢:
-+com.github.apple.coremltools.source_dialectTorchScript¢:
-,com.github.apple.coremltools.conversion_date
-2026-04-07²Ýé
-mainà
-#
-user_features
-
-
-CoreML5¯
-CoreML5£user_embedding~
-const%
-user_features_to_fp16_dtype_0
-*3
-name+
-#
-!"
-user_features_to_fp16_dtype_0*
-val
-
-
-"
-fp16¡
-const+
-var_0_weight_to_fp16
-
-
-€
-*)
-name!
-
-"
-op_0_weight_to_fp16*@
-val9
-
-
-€
-*"
-@model_path/weights/weight.bin@’
-const#
-var_0_bias_to_fp16
-
-
-€*'
-name
-
-"
-op_0_bias_to_fp16*;
-val4
-
-
-€*#
-@model_path/weights/weight.bin€#•
-cast*
-dtype!
-
-user_features_to_fp16_dtype_0
-x
-
-user_features+
-user_features_to_fp16
-
-
-
-*
-name
-
-
-"
-cast_1Á
-linear"
-weight
-
-var_0_weight_to_fp16
-bias
-
-var_0_bias_to_fp16
-x
-
-user_features_to_fp16)
-linear_0_cast_fp16
-
-
-
-€*(
-name 
-
-"
-linear_0_cast_fp16v
-relu
-x
-
-linear_0_cast_fp16(
-input_5_cast_fp16
-
-
-
-€*'
-name
-
-"
-input_5_cast_fp16¢
-const+
-var_3_weight_to_fp16
-
-
-@
-€*)
-name!
-
-"
-op_3_weight_to_fp16*A
-val:
-
-
-@
-€*#
-@model_path/weights/weight.binÀ%‘
-const"
-var_3_bias_to_fp16
-
-
-
-@*'
-name
-
-"
-op_3_bias_to_fp16*;
-val4
-
-
-
-@*$
-@model_path/weights/weight.bin€¦¼
-linear"
-weight
-
-var_3_weight_to_fp16
-bias
-
-var_3_bias_to_fp16
-x
-
-input_5_cast_fp16(
-linear_1_cast_fp16
-
-
-
-@*(
-name 
-
-"
-linear_1_cast_fp16q
-relu
-x
-
-linear_1_cast_fp16%
-input_cast_fp16
-
-
-
-@*%
-name
-
-"
-input_cast_fp16¡
-const*
-var_5_weight_to_fp16
-
-
- 
-@*)
-name!
-
-"
-op_5_weight_to_fp16*A
-val:
-
-
- 
-@*$
-@model_path/weights/weight.binÀ§‘
-const"
-var_5_bias_to_fp16
-
-
-
- *'
-name
-
-"
-op_5_bias_to_fp16*;
-val4
-
-
-
- *$
-@model_path/weights/weight.bin€Èº
-linear"
-weight
-
-var_5_weight_to_fp16
-bias
-
-var_5_bias_to_fp16
-x
-
-input_cast_fp16(
-linear_2_cast_fp16
-
-
-
- *(
-name 
-
-"
-linear_2_cast_fp16ˆ
-const*
-"linear_2_cast_fp16_to_fp32_dtype_0
-*8
-name0
-(
-&"$
-"linear_2_cast_fp16_to_fp32_dtype_0*
-val
-
-
-"
-fp32˜
-cast/
-dtype&
-$
-"linear_2_cast_fp16_to_fp32_dtype_0
-x
-
-linear_2_cast_fp16$
-user_embedding
-
-
- *
-name
-
-
-"
-cast_0"ì
-	buildInfoÞ"
-
-
-Ë"È
-6
-!
-
-"
-coremltools-version
-	
-"
-9.0
-G
-)
-!
-"
-coremltools-component-torch
-
-"
-2.10.0+cu128
-E
-(
- 
-"
-coremltools-source-dialect
-
-"
-TorchScript
