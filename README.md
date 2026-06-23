@@ -1,73 +1,33 @@
-# React + TypeScript + Vite
+# NeuroYoga Architecture Showcase
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository hosts the interactive frontend presentation for **NeuroYoga**, a cutting-edge Machine Learning pipeline that fuses real-time smartwatch biometrics with a Two-Tower (Dual Encoder) recommendation system.
 
-Currently, two official plugins are available:
+## 🧠 Project Architecture
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The core of this project revolves around bridging complex ML architectures with high-performance, on-device edge execution:
 
-## React Compiler
+1. **Two-Tower Dual Encoder:** A scalable recommendation engine trained to map user biometric states (HR, HRV, sleep, noise levels) and user constraints (injuries, goals) into a shared latent space with pose embeddings.
+2. **On-Device Inference:** The model has been compiled to `ONNX` and deployed directly to the browser using `onnxruntime-web`, ensuring zero-latency inference and 100% data privacy.
+3. **Graph Neural Networks (GNN):** Leveraged for resolving complex spatial dependencies and classifying interconnected biometric data.
+4. **Local SLM Orchestration:** A Small Language Model (SLM) running via Web Workers generates dynamic, conversational recommendations natively on the user's device.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Tech Stack
 
-## Expanding the ESLint configuration
+- **Machine Learning:** PyTorch, ONNX Runtime, LlamaParse, CoreML
+- **Frontend Presentation:** React, TypeScript, Vite, Framer Motion, TailwindCSS
+- **Deployment:** Vercel (Frontend), Edge Inference (Client-Side)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📂 Repository Structure
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- `ml/`: Contains the core Jupyter Notebooks detailing the Two-Tower Architecture training pipeline, data extraction logic, and CoreML/ONNX exports.
+- `src/`: The React application powering the interactive, scroll-driven visualization of the pipeline.
+- `public/`: Hosts the exported `user_tower.onnx` models, scaler parameters, and precomputed embeddings for the edge-inference engine.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🛠️ Running Locally
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Run the dev server: `npm run dev`
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+*Built to demonstrate scalable ML architecture and edge deployment strategies.*
