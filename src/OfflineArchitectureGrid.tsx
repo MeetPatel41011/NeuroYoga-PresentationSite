@@ -31,7 +31,7 @@ export const OfflineArchitectureGrid = () => {
                 {/* Central Node */}
                 <div className="relative flex flex-col items-center shrink-0 w-[40%]">
                   <div className="w-full bg-slate-950 border border-indigo-500/30 shadow-[0_0_20px_rgba(99,102,241,0.2)] rounded-2xl p-4 flex flex-col items-center justify-center relative z-10">
-                    <span className="text-2xl mb-1">🧠</span>
+                    <BrainCircuit size={24} className="mb-1 text-indigo-400" />
                     <span className="text-[10px] font-black text-white uppercase tracking-tight text-center">LlamaParse<br/>+ GPT-4o</span>
                   </div>
                   
@@ -88,7 +88,7 @@ export const OfflineArchitectureGrid = () => {
               {/* Top Block */}
               <div className="relative z-10 flex flex-col items-center gap-2 mb-2">
                 <div className="bg-slate-800/80 border border-slate-700/50 rounded px-2 py-1.5 shadow-sm whitespace-nowrap hidden md:block">
-                  <span className="text-[8px] font-mono text-slate-300 block">👤 User: [Stressed, Wrist Pain, at Office]</span>
+                  <span className="text-[8px] font-mono text-slate-300 block">User: [Stressed, Wrist Pain, at Office]</span>
                 </div>
                 <div className="bg-slate-800 border border-slate-700 rounded-xl py-3 px-6 text-center w-56 shadow-inner">
                   <span className="text-[11px] font-bold text-white uppercase tracking-widest block">UserSimulator</span>
@@ -283,10 +283,10 @@ export const OfflineArchitectureGrid = () => {
                 </div>
                 <div className="flex flex-col items-start gap-2 max-w-max mx-auto">
                   <div className="bg-slate-950 border border-slate-800 rounded px-3 py-1.5 shadow-sm w-full text-left">
-                    <span className="text-[8px] font-mono text-emerald-400">🟩 If Target=1: Pull vectors together</span>
+                    <span className="text-[8px] font-mono text-emerald-400">If Target=1: Pull vectors together</span>
                   </div>
                   <div className="bg-slate-950 border border-slate-800 rounded px-3 py-1.5 shadow-sm w-full text-left">
-                    <span className="text-[8px] font-mono text-rose-400">🟥 If Target=0: Push vectors apart</span>
+                    <span className="text-[8px] font-mono text-rose-400">If Target=0: Push vectors apart</span>
                   </div>
                 </div>
               </div>

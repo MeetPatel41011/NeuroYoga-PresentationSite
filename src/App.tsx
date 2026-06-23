@@ -288,7 +288,7 @@ export default function App() {
   const [selectedPoses, setSelectedPoses] = useState<string[]>([]);
   const [slmText, setSlmText] = useState("");
   
-  // Real models and data
+  // Local model and data state
   const [onnxSession, setOnnxSession] = useState<InferenceSession | null>(null);
   const [poseVectors, setPoseVectors] = useState<any>(null);
   const [scalerParams, setScalerParams] = useState<any>(null);
@@ -359,7 +359,7 @@ export default function App() {
       // We no longer cap progress at 1, we let it grow to trigger Phase 2
       const progress = scrollY / viewportH;
 
-      // Textbox 1: solid → clean dissolve
+      // Handle opacity transitions for text overlays
       if (textbox1Ref.current) {
         const opacity1 = Math.max(1 - (progress * 1.5), 0);
         textbox1Ref.current.style.opacity = String(opacity1);
@@ -371,14 +371,12 @@ export default function App() {
         let r1, g1, b1, r2, g2, b2, r3, g3, b3;
 
         if (progress <= 1) {
-          // Phase 1: Biometric Tech (Emerald/Blue) → Meditative Focus (Slate/Navy)
+          // Interpolate background across viewport scroll
           r1 = lerp(110, 15, progress); g1 = lerp(231, 23, progress); b1 = lerp(183, 42, progress);
           r2 = lerp(56, 46, progress); g2 = lerp(189, 16, progress); b2 = lerp(248, 101, progress);
           r3 = lerp(99, 8, progress); g3 = lerp(102, 47, progress); b3 = lerp(241, 73, progress);
         } else {
-          // Phase 2: Meditative Focus (Slate/Navy) → Pipeline Black (#09090b -> rgb(9,9,11))
-          // Multiplying by 2 forces the transition to complete twice as fast
-          // so it is 100% black by the time Section 3 is in view.
+          // Transition to dark mode baseline for inference view
           const p2 = Math.min((progress - 1) * 2, 1);
           r1 = lerp(15, 9, p2); g1 = lerp(23, 9, p2); b1 = lerp(42, 11, p2);
           r2 = lerp(46, 9, p2); g2 = lerp(16, 9, p2); b2 = lerp(101, 11, p2);
@@ -413,13 +411,7 @@ export default function App() {
     setStep(0);
     setSlmText("Generating...");
 
-    // 1. Instant Sensor Fusion Math
-    let pState = "Energy";
-    if (metrics.hr > 100 || metrics.noise > 75) pState = "Stress";
-    else if (metrics.sleep > 6 && metrics.hrv > 60) pState = "Relaxation";
-    setPredictedState(pState);
-
-    // 2. Start ONNX Inference + Vector Search asynchronously IMMEDIATELY
+    // Compute fused features and initialize asynchronous inference
     const inferencePromise = (async () => {
       const arr = new Float32Array(17);
       let idx = 0;
@@ -456,33 +448,34 @@ export default function App() {
       return { userEmbedding, topPoses };
     })();
 
-    // 3. Lightning Fast Sequential Animation (Visuals overlap with inference)
-    setStep(1); // Card 1 active
+    // Sequence visual pipeline overlapping with active inference
+    setStep(1);
     await new Promise(r => setTimeout(r, 200));
-    setStep(2); // Card 1 locked
+    setStep(2);
+    await new Promise(r => setTimeout(r, 200));
 
     setStep(3); // Card 2 active (Flashing numbers indicating computation)
     
-    // HOLD HERE ONLY IF INFERENCE IS STILL RUNNING
+    // Synchronize UI pipeline with inference completion
     const { userEmbedding, topPoses } = await inferencePromise;
     
-    // Apply actual ONNX results to UI state
+    // Apply inference results to local state
     setLatentVector(`[${userEmbedding[0].toFixed(2)}, ${userEmbedding[1].toFixed(2)}, ${userEmbedding[2].toFixed(2)}, ... ${userEmbedding[31].toFixed(2)}]`);
     setSelectedPoses(topPoses);
     
-    // Proceed quickly through the rest of the pipeline
-    setStep(4); // Card 2 locked with real vector
+    // Proceed to matching visualization
+    setStep(4);
     await new Promise(r => setTimeout(r, 150));
 
-    setStep(5); // Card 3 active
+    setStep(5);
     await new Promise(r => setTimeout(r, 150));
-    setStep(6); // Card 3 locked with matches
+    setStep(6);
     await new Promise(r => setTimeout(r, 150));
 
-    setStep(7); // iPhone active
-    setStep(8); // iPhone typing SLM starts immediately
+    setStep(7);
+    setStep(8);
 
-    // 4. Trigger SLM Generation via Web Worker
+    // Trigger local SLM processingWorker
     if (worker.current) {
         const prompt = `Write a short 2 sentence natural yoga recommendation. User is in ${pState} state with ${userOptions.injury} injury at ${userOptions.location}. Recommended poses: ${topPoses.join(", ")}.`;
         worker.current.postMessage({ type: 'generate', text: prompt });
@@ -518,7 +511,7 @@ export default function App() {
         style={{
           position: 'relative',
           zIndex: 10,
-          height: '85vh', // <-- Reduced from 100vh to bring Page 2 up 1 scroll faster
+          height: '85vh',
           width: '100%',
           display: 'flex',
           alignItems: 'center',
